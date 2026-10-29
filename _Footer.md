@@ -1,0 +1,1 @@
+© Heiwase Karate Szeged 2026 
