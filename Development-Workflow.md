@@ -39,7 +39,7 @@ When creating or triaging an Issue/Sub-Issue, the following metadata must be str
 >
 > * All newly created Issues must be placed in the `Backlog` column of the `HeiwaseWeb` project.
 >
-> * **Work-In-Progress (WIP) Limit:** Only **one Epic** (and its associated Sub-Issues) is permitted to be in the `Ready` status at any given time to maintain focus and delivery speed.
+> * **Work-In-Progress (WIP) Limit:** Only the **Milestone's Epics (and their associated Sub-Issues) that is currently in progress** is permitted to be in the `Ready` status, and only **one Epic** and **one of its Sub-Issues** is permitted to be `In Progress` at any given time to maintain focus and delivery speed.
 
 ## 2. Issue Standard Format
 
