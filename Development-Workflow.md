@@ -41,6 +41,8 @@ When creating or triaging an Issue/Sub-Issue, the following metadata must be str
 >
 > * **Work-In-Progress (WIP) Limit:** Only the **Milestone's Epics (and their associated Sub-Issues) that is currently in progress** is permitted to be in the `Ready` status, and only **one Epic** and **one of its Sub-Issues** is permitted to be `In Progress` at any given time to maintain focus and delivery speed.
 >
+> If one branch solves two Sub-Issues or Epics at the same time, the Issues should be linked as _Related to_ with each other, and each of the can be moved to the `In Progress` stadium.
+>
 > * After placing the Issue to the `Ready` column, each Issue and Sub-Issue needs to get a priority level, which is `P0`, `P1` and `P2` in severity order respectively. Also a task size needs to be estimated.
 
 ## 2. Issue Standard Format
