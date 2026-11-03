@@ -40,6 +40,8 @@ When creating or triaging an Issue/Sub-Issue, the following metadata must be str
 > * All newly created Issues must be placed in the `Backlog` column of the `HeiwaseWeb` project.
 >
 > * **Work-In-Progress (WIP) Limit:** Only the **Milestone's Epics (and their associated Sub-Issues) that is currently in progress** is permitted to be in the `Ready` status, and only **one Epic** and **one of its Sub-Issues** is permitted to be `In Progress` at any given time to maintain focus and delivery speed.
+>
+> * After placing the Issue to the `Ready` column, each Issue and Sub-Issue needs to get a priority level, which is `P0`, `P1` and `P2` in severity order respectively.
 
 ## 2. Issue Standard Format
 
@@ -82,8 +84,8 @@ Before writing code, ensure you have:
 When you begin development on a task:
 
 1. Move the task **and its parent Epic** to the `In Progress` column.
-
-2. Create your working branch from the latest `master` and link it directly to the active task.
+2. Sign the starting date, and give it an estimate story point.
+3. Create your working branch from the latest `master` and link it directly to the active task.
 
 ### 3.3 Branching Strategy
 
@@ -108,7 +110,7 @@ Code integration is handled exclusively through Pull Requests (PRs).
 
 * **Project Tracking:** The PR must be linked to an active Milestone and added to the `HeiwaseWeb` project in the `In Review` status.
 
-* **Task Synchronization:** The corresponding Sub-Issue must also be moved to `In Review`.
+* **Task Synchronization:** The corresponding Sub-Issue must also be moved to `In Review`. Give the task a closing date.
 
 * *Note: Assigning a specific Reviewer and writing a detailed PR description are optional, though highly encouraged.*
 
